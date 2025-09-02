@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model Assignment</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>CSS Box Model Demonstration</h1>
+        <p>This page shows proper use of selectors and CSS box model properties.</p>
+    </header>
+
+    <main>
+        <section class="box-model-section">
+            <h2>Box Model Examples</h2>
+            <div class="box-content">
+                <div class="box content-box">
+                    <h3>Content-Box Example</h3>
+                    <p>Width: 200px + Padding: 20px + Border: 5px = Total: 250px</p>
+                </div>
+                <div class="box border-box">
+                    <h3>Border-Box Example</h3>
+                    <p>Width: 200px (includes padding and border)</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="selectors-section">
+            <h2>CSS Selectors Demonstration</h2>
+            <p class="intro-text">This paragraph uses a class selector.</p>
+            <p id="special-paragraph">This paragraph uses an ID selector.</p>
+            <div class="container">
+                <p>This paragraph is inside a container (descendant selector).</p>
+            </div>
+        </section>
+
+        <section class="layout-section">
+            <h2>Layout and Spacing</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Card Title 1</h3>
+                    <p>This demonstrates consistent spacing using margin and padding.</p>
+                </div>
+                <div class="card">
+                    <h3>Card Title 2</h3>
+                    <p>Box model properties are applied uniformly.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 CSS Box Model Assignment</p>
+    </footer>
+</body>
+</html>
